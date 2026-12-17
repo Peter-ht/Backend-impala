@@ -9,5 +9,5 @@ except ModuleNotFoundError:
 
 load_dotenv()
 
-DATABASE_URL = os.getenv("DATABASE_URL", "squlite:///./club.db")
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./impala.db")
 FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173")
