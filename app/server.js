@@ -5,11 +5,11 @@ import Database from "better-sqlite3";
 
 const app = express();
 
-// CORS — uses your FRONTEND_URL
+
 app.use(cors({ origin: process.env.FRONTEND_URL }));
 app.use(express.json());
 
-// SQLite — uses your DATABASE_URL (path after ///)
+
 const db = new Database(process.env.DATABASE_URL.replace("sqlite:///", ""));
 
 // Example: create table on startup
