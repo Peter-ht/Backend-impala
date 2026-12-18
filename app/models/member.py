@@ -6,7 +6,7 @@ from sqlalchemy.orm import Mapped, mapped_column
 from ..database import Base
 
 class Member(Base):
-    __tablename___ = "members"
+    __tablename__ = "members"
 
 
     id:Mapped[int] = mapped_column(primary_key=True)
