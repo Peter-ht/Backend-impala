@@ -3,7 +3,6 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from  config import FRONTEND_URL
 from  database import Base, engine
-from .models import event, match, member, scholarship, tournament  
 from .routers import events, members, scholarships, scores, tournaments
 
 
